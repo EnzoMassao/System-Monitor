@@ -1,0 +1,32 @@
+[
+  {
+    "nome": "Notebook Mana",
+    "tipo": "Computador",
+    "icone": "💻",
+    "ip": "192.168.1.103",
+    "setor": "Sala",
+    "agente": true,
+    "porta": 5000,
+    "alertar_offline": true
+  },
+  {
+    "nome": "Iphone",
+    "tipo": "Celular",
+    "icone": "",
+    "ip": "172.20.10.1",
+    "setor": "Sem setor",
+    "agente": false,
+    "porta": 5000,
+    "alertar_offline": false
+  },
+  {
+    "nome": "NOTEBOOK-Fritz",
+    "tipo": "Computador",
+    "icone": "",
+    "ip": "172.20.10.2",
+    "setor": "sala",
+    "agente": true,
+    "porta": 5000,
+    "alertar_offline": true
+  }
+]
