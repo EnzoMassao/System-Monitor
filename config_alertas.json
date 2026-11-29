@@ -1,0 +1,14 @@
+{
+  "intervalo": 5,
+  "lim_atencao": 59,
+  "lim_critico": 84,
+  "email_ativo": true,
+  "destinatarios": "981287980enzo@gmail.com",
+  "telegram_ativo": false,
+  "telegram_chat_id": "",
+  "persistencia": 2,
+  "lembrete_min": 30,
+  "avisar_normalizou": true,
+  "alertar_offline": true,
+  "alertar_internet": true
+}
